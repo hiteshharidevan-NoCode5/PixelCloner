@@ -1,0 +1,2 @@
+rootProject.name = "PixelCloner"
+include ':app'
